@@ -168,6 +168,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+- **[ai-panel (`ai-dashboad/ai-panel`)](https://github.com/ai-dashboad/ai-panel)**  
+  MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility and cross-protocol conversion, upstream key-pool failover, rate limits, and prepaid usage billing.
+
+
+
 - **[Portkey AI Gateway (`Portkey-AI/gateway`)](https://github.com)**  
 
   MIT-licensed lightweight TypeScript/Node.js edge-ready AI gateway implementing load balancing, automatic retries, fallbacks, and multimodal routing across 250+ models.
