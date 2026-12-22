@@ -69,46 +69,46 @@ The global LLM Gateway and AI API management market is estimated at **$1.5B–$2
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[freellmapi (`tashfeenahmed/freellmapi`)](https://github.com/tashfeenahmed/freellmapi)** <a href="https://github.com/tashfeenahmed/freellmapi/stargazers"><img src="https://img.shields.io/github/stars/tashfeenahmed/freellmapi?style=social&color=white" alt="GitHub stars"></a>  
+- **[freellmapi (`tashfeenahmed/freellmapi`)](https://github.com/tashfeenahmed/freellmapi)** <a href="https://github.com/tashfeenahmed/freellmapi/stargazers"><img src="https://img.shields.io/github/stars/tashfeenahmed/freellmapi?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source LLM API routing and aggregation project simplifying access, key rotation, and fallback orchestration across free and community-hosted LLM endpoints.
 
-- **[LiteLLM Proxy (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** <a href="https://github.com/BerriAI/litellm/stargazers"><img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white" alt="GitHub stars"></a>  
+- **[LiteLLM Proxy (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** <a href="https://github.com/BerriAI/litellm/stargazers"><img src="https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white" alt="GitHub_Stars"></a>  
   Industry-standard MIT-licensed Python LLM gateway translating 100+ model APIs (OpenAI, Anthropic, Vertex, Bedrock, vLLM, Ollama) into a unified OpenAI-compatible interface with spend tracking and fallbacks.
 
-- **[New API (`QuantumNous/new-api`)](https://github.com/QuantumNous/new-api)** <a href="https://github.com/QuantumNous/new-api/stargazers"><img src="https://img.shields.io/github/stars/QuantumNous/new-api?style=social&color=white" alt="GitHub stars"></a>  
+- **[New API (`QuantumNous/new-api`)](https://github.com/QuantumNous/new-api)** <a href="https://github.com/QuantumNous/new-api/stargazers"><img src="https://img.shields.io/github/stars/QuantumNous/new-api?style=social&color=white" alt="GitHub_Stars"></a>  
   Next-generation open-source AI model interface and key distribution gateway supporting multi-provider aggregation, billing, and unified OpenAI-compatible routing.
 
-- **[Kong Gateway (`kong/kong`)](https://github.com/kong/kong)** <a href="https://github.com/kong/kong/stargazers"><img src="https://img.shields.io/github/stars/kong/kong?style=social&color=white" alt="GitHub stars"></a>  
+- **[Kong Gateway (`kong/kong`)](https://github.com/kong/kong)** <a href="https://github.com/kong/kong/stargazers"><img src="https://img.shields.io/github/stars/kong/kong?style=social&color=white" alt="GitHub_Stars"></a>  
   Cloud-native, high-performance API gateway with extensible AI plugins for multi-LLM routing, prompt templates, token rate limiting, and semantic caching.
 
-- **[One API (`songquanpeng/one-api`)](https://github.com/songquanpeng/one-api)** <a href="https://github.com/songquanpeng/one-api/stargazers"><img src="https://img.shields.io/github/stars/songquanpeng/one-api?style=social&color=white" alt="GitHub stars"></a>  
+- **[One API (`songquanpeng/one-api`)](https://github.com/songquanpeng/one-api)** <a href="https://github.com/songquanpeng/one-api/stargazers"><img src="https://img.shields.io/github/stars/songquanpeng/one-api?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source LLM API management and distribution system unifying OpenAI, Azure, Anthropic, Gemini, and local models behind a single key and quota control plane.
 
-- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix/stargazers"><img src="https://img.shields.io/github/stars/apache/apisix?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix/stargazers"><img src="https://img.shields.io/github/stars/apache/apisix?style=social&color=white" alt="GitHub_Stars"></a>  
   Dynamic, real-time, high-performance CNCF API gateway featuring built-in AI proxy plugins for LLM load balancing, token rate limiting, and failover routing.
 
-- **[TensorZero (`tensorzero/tensorzero`)](https://github.com/tensorzero/tensorzero)** <a href="https://github.com/tensorzero/tensorzero/stargazers"><img src="https://img.shields.io/github/stars/tensorzero/tensorzero?style=social&color=white" alt="GitHub stars"></a>  
+- **[TensorZero (`tensorzero/tensorzero`)](https://github.com/tensorzero/tensorzero)** <a href="https://github.com/tensorzero/tensorzero/stargazers"><img src="https://img.shields.io/github/stars/tensorzero/tensorzero?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 open-source Rust gateway, observability, and optimization stack unifying inference routing, ClickHouse telemetry, A/B experimentation, and automated prompt/model feedback loops.
 
-- **[Bifrost (`maximhq/bifrost`)](https://github.com/maximhq/bifrost)** <a href="https://github.com/maximhq/bifrost/stargazers"><img src="https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white" alt="GitHub stars"></a>  
+- **[Bifrost (`maximhq/bifrost`)](https://github.com/maximhq/bifrost)** <a href="https://github.com/maximhq/bifrost/stargazers"><img src="https://img.shields.io/github/stars/maximhq/bifrost?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 ultra-fast LLM gateway written in Go engineered for sub-millisecond routing overhead, automatic provider failovers, semantic caching, and MCP tool governance.
 
-- **[GPTCache (`zilliztech/GPTCache`)](https://github.com/zilliztech/GPTCache)** <a href="https://github.com/zilliztech/GPTCache/stargazers"><img src="https://img.shields.io/github/stars/zilliztech/GPTCache?style=social&color=white" alt="GitHub stars"></a>  
+- **[GPTCache (`zilliztech/GPTCache`)](https://github.com/zilliztech/GPTCache)** <a href="https://github.com/zilliztech/GPTCache/stargazers"><img src="https://img.shields.io/github/stars/zilliztech/GPTCache?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source semantic cache for LLMs that stores and retrieves semantically similar prompt responses to cut latency and inference costs.
 
-- **[NeMo Guardrails (`NVIDIA-NeMo/Guardrails`)](https://github.com/NVIDIA-NeMo/Guardrails)** <a href="https://github.com/NVIDIA-NeMo/Guardrails/stargazers"><img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social&color=white" alt="GitHub stars"></a>  
+- **[NeMo Guardrails (`NVIDIA-NeMo/Guardrails`)](https://github.com/NVIDIA-NeMo/Guardrails)** <a href="https://github.com/NVIDIA-NeMo/Guardrails/stargazers"><img src="https://img.shields.io/github/stars/NVIDIA-NeMo/Guardrails?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 programmable rails toolkit sitting between user applications and LLMs to enforce topical, safety, jailbreak, and fact-checking policies.
 
-- **[RouteLLM (`lm-sys/RouteLLM`)](https://github.com/lm-sys/RouteLLM)** <a href="https://github.com/lm-sys/RouteLLM/stargazers"><img src="https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white" alt="GitHub stars"></a>  
+- **[RouteLLM (`lm-sys/RouteLLM`)](https://github.com/lm-sys/RouteLLM)** <a href="https://github.com/lm-sys/RouteLLM/stargazers"><img src="https://img.shields.io/github/stars/lm-sys/RouteLLM?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache-2.0 framework by LMSYS for training and serving cost-aware LLM routers that dynamically dispatch simple queries to smaller open models and complex prompts to frontier models.
 
-- **[kgateway (`kgateway-dev/kgateway`)](https://github.com/kgateway-dev/kgateway)** <a href="https://github.com/kgateway-dev/kgateway/stargazers"><img src="https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white" alt="GitHub stars"></a>  
+- **[kgateway (`kgateway-dev/kgateway`)](https://github.com/kgateway-dev/kgateway)** <a href="https://github.com/kgateway-dev/kgateway/stargazers"><img src="https://img.shields.io/github/stars/kgateway-dev/kgateway?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF sandbox cloud-native API and AI gateway supporting Kubernetes Gateway API Inference Extension, prompt enrichment, token rate limiting, and MCP server routing.
 
-- **[LLM Guard (`protectai/llm-guard`)](https://github.com/protectai/llm-guard)** <a href="https://github.com/protectai/llm-guard/stargazers"><img src="https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white" alt="GitHub stars"></a>  
+- **[LLM Guard (`protectai/llm-guard`)](https://github.com/protectai/llm-guard)** <a href="https://github.com/protectai/llm-guard/stargazers"><img src="https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white" alt="GitHub_Stars"></a>  
   MIT-licensed open-source security scanner for LLM gateways providing real-time PII anonymization, prompt-injection detection, and toxicity filtering on inputs and outputs.
 
-- **[Envoy AI Gateway (`envoyproxy/ai-gateway`)](https://github.com/envoyproxy/ai-gateway)** <a href="https://github.com/envoyproxy/ai-gateway/stargazers"><img src="https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white" alt="GitHub stars"></a>  
+- **[Envoy AI Gateway (`envoyproxy/ai-gateway`)](https://github.com/envoyproxy/ai-gateway)** <a href="https://github.com/envoyproxy/ai-gateway/stargazers"><img src="https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF-backed open-source AI gateway built on Envoy Proxy and Kubernetes Gateway API providing unified LLM routing, token-based rate limiting, and upstream credential security.
 
 
