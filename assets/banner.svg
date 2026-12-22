@@ -1,0 +1,88 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1021"/>
+      <stop offset="50%" stop-color="#141E3C"/>
+      <stop offset="100%" stop-color="#0D152B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Dynamic Routing Flow Lines (Background) -->
+  <g fill="none" stroke-width="2" opacity="0.5">
+    <path d="M 60 150 C 200 150, 220 65, 360 65" stroke="#38BDF8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 150 C 200 150, 220 235, 360 235" stroke="#818CF8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 840 65 C 980 65, 1000 150, 1140 150" stroke="#C084FC" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 840 235 C 980 235, 1000 150, 1140 150" stroke="#38BDF8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Gateway Nodes (Left & Right edges, away from center text) -->
+  <g opacity="0.85">
+    <circle cx="60" cy="150" r="8" fill="#38BDF8" filter="url(#glow)">
+      <animate attributeName="r" values="7;10;7" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1140" cy="150" r="8" fill="#C084FC" filter="url(#glow)">
+      <animate attributeName="r" values="7;10;7" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Floating Provider Pills (Top/Bottom Corners) -->
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">
+    <rect x="40" y="32" width="110" height="26" rx="13" fill="#1E293B" stroke="#38BDF8" stroke-width="1" opacity="0.8"/>
+    <text x="95" y="49" fill="#E2E8F0" text-anchor="middle">OpenAI API</text>
+
+    <rect x="40" y="242" width="110" height="26" rx="13" fill="#1E293B" stroke="#818CF8" stroke-width="1" opacity="0.8"/>
+    <text x="95" y="259" fill="#E2E8F0" text-anchor="middle">Anthropic</text>
+
+    <rect x="1050" y="32" width="110" height="26" rx="13" fill="#1E293B" stroke="#C084FC" stroke-width="1" opacity="0.8"/>
+    <text x="1105" y="49" fill="#E2E8F0" text-anchor="middle">Fallbacks</text>
+
+    <rect x="1050" y="242" width="110" height="26" rx="13" fill="#1E293B" stroke="#38BDF8" stroke-width="1" opacity="0.8"/>
+    <text x="1105" y="259" fill="#E2E8F0" text-anchor="middle">Guardrails</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g transform="translate(600, 130)">
+    <rect x="-410" y="-65" width="820" height="145" rx="14" fill="#0B1021" fill-opacity="0.82" stroke="url(#accentGrad)" stroke-width="1.5"/>
+    <text x="0" y="-12" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.5">
+      Awesome LLM Gateway &amp; API Routing
+    </text>
+    <text x="0" y="26" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="500" fill="#94A3B8" text-anchor="middle">
+      Unified OpenAI-Compatible APIs • Semantic Caching • Multi-Provider Fallbacks • AI Guardrails
+    </text>
+    <text x="0" y="54" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#38BDF8" text-anchor="middle">
+      Curated SaaS Platforms &amp; Open-Source Infrastructure
+    </text>
+  </g>
+</svg>
